@@ -9,11 +9,11 @@ it does not replace the kernel image or flash the Jetson.
 
 ## Start here
 
-1. Read [Installation](Installation).
+1. Read [Installation](https://github.com/ThatOneGuyGreggers/jetson-uinput-module/wiki/Installation).
 2. Run the included verification script.
-3. See [Sunshine](Sunshine) to restart and validate remote input.
-4. Use [Troubleshooting](Troubleshooting) if the kernel or module differs.
-5. Read [Removal](Removal) before uninstalling.
+3. See [Sunshine](https://github.com/ThatOneGuyGreggers/jetson-uinput-module/wiki/Sunshine) to restart and validate remote input.
+4. Use [Troubleshooting](https://github.com/ThatOneGuyGreggers/jetson-uinput-module/wiki/Troubleshooting) if the kernel or module differs.
+5. Read [Removal](https://github.com/ThatOneGuyGreggers/jetson-uinput-module/wiki/Removal) before uninstalling.
 
 ## Why this exists
 

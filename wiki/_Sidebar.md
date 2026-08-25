@@ -1,7 +1,7 @@
 **Jetson uinput module**
 
-- [Home](Home)
-- [Installation](Installation)
-- [Sunshine](Sunshine)
-- [Troubleshooting](Troubleshooting)
-- [Removal](Removal)
+- [Home](https://github.com/ThatOneGuyGreggers/jetson-uinput-module/wiki)
+- [Installation](https://github.com/ThatOneGuyGreggers/jetson-uinput-module/wiki/Installation)
+- [Sunshine](https://github.com/ThatOneGuyGreggers/jetson-uinput-module/wiki/Sunshine)
+- [Troubleshooting](https://github.com/ThatOneGuyGreggers/jetson-uinput-module/wiki/Troubleshooting)
+- [Removal](https://github.com/ThatOneGuyGreggers/jetson-uinput-module/wiki/Removal)
