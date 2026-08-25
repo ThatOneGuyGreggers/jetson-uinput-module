@@ -3,11 +3,15 @@
 ## Requirements
 
 - NVIDIA Jetson Linux 39.2.1
+- NVIDIA JetPack `7.2.1-b49`
 - Running kernel `6.8.12-1021-tegra`
 - AArch64 Jetson device
 - Matching `nvidia-l4t-kernel-headers`
 - Internet access for the NVIDIA source download
 - Approximately 700 MB of temporary disk space
+
+The validated hardware is the
+[Seeed Studio NVIDIA Jetson AGX Orin 32GB H01](https://wiki.seeedstudio.com/Jetson_AGX_Orin_32GB_H01_Flash_Jetpack/).
 
 Confirm the kernel:
 

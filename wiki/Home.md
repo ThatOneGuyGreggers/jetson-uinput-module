@@ -35,3 +35,13 @@ than replacing `/boot/Image` and requires no reboot for initial use.
 This repository supports one exact kernel ABI: `6.8.12-1021-tegra` from
 Jetson Linux 39.2.1. It does not claim compatibility with other JetPack or
 Jetson Linux releases.
+
+## Tested hardware
+
+This project was built and tested on the
+[Seeed Studio NVIDIA Jetson AGX Orin 32GB H01](https://wiki.seeedstudio.com/Jetson_AGX_Orin_32GB_H01_Flash_Jetpack/)
+running JetPack `7.2.1-b49`, Jetson Linux 39.2.1, and kernel
+`6.8.12-1021-tegra`.
+
+Other Jetson modules, carrier boards, JetPack releases, and kernel versions
+have not been tested.

@@ -13,12 +13,23 @@ replacing the stock kernel image or flashing the device.
 ## Supported system
 
 - NVIDIA Jetson Linux 39.2.1
+- NVIDIA JetPack `7.2.1-b49`
 - Kernel `6.8.12-1021-tegra`
 - AArch64
 - Matching `nvidia-l4t-kernel-headers` package installed
 
 The scripts intentionally stop on other kernels. Kernel modules are tied to a
 specific kernel ABI; bypassing that check can make a system unstable.
+
+## Tested hardware
+
+This project was built and tested on the
+[Seeed Studio NVIDIA Jetson AGX Orin 32GB H01](https://wiki.seeedstudio.com/Jetson_AGX_Orin_32GB_H01_Flash_Jetpack/)
+running JetPack `7.2.1-b49`, Jetson Linux 39.2.1, and kernel
+`6.8.12-1021-tegra`.
+
+Other Jetson modules, carrier boards, JetPack releases, and kernel versions
+have not been tested.
 
 ## Quick start
 
