@@ -2,9 +2,11 @@
 
 ## Unsupported kernel
 
-The build intentionally rejects kernels other than `6.8.12-1021-tegra`.
-Never force-load a module built for another ABI. Obtain source matching the
-new release and update the source and checksum pins before rebuilding.
+The build intentionally rejects kernels other than the supported releases:
+`6.8.12-1021-tegra` (Jetson Linux 39.2.1) and `6.8.12-1029-tegra` (Jetson
+Linux 39.2.2). Never force-load a module built for another ABI. Obtain source
+matching the new release and update the source and checksum pins before
+rebuilding.
 
 ## Missing headers
 

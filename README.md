@@ -1,8 +1,8 @@
 # Jetson uinput module
 
 Build and install Linux `uinput` as a loadable module on NVIDIA Jetson Linux
-39.2.1 when the stock `6.8.12-1021-tegra` kernel was shipped with
-`CONFIG_INPUT_UINPUT` disabled.
+39.2.1 and 39.2.2 when the stock `6.8.12-1021-tegra` or `6.8.12-1029-tegra`
+kernel was shipped with `CONFIG_INPUT_UINPUT` disabled.
 
 This restores `/dev/uinput` for applications such as Sunshine without
 replacing the stock kernel image or flashing the device.
@@ -12,9 +12,9 @@ replacing the stock kernel image or flashing the device.
 
 ## Supported system
 
-- NVIDIA Jetson Linux 39.2.1
-- NVIDIA JetPack `7.2.1-b49`
-- Kernel `6.8.12-1021-tegra`
+- NVIDIA Jetson Linux 39.2.1 or 39.2.2
+- NVIDIA JetPack `7.2.1-b49` or `7.2.2`
+- Kernel `6.8.12-1021-tegra` or `6.8.12-1029-tegra`
 - AArch64
 - Matching `nvidia-l4t-kernel-headers` package installed
 
@@ -27,6 +27,10 @@ This project was built and tested on the
 [Seeed Studio NVIDIA Jetson AGX Orin 32GB H01](https://wiki.seeedstudio.com/Jetson_AGX_Orin_32GB_H01_Flash_Jetpack/)
 running JetPack `7.2.1-b49`, Jetson Linux 39.2.1, and kernel
 `6.8.12-1021-tegra`.
+
+`uinput.ko` has also been built successfully on a Jetson host running kernel
+`6.8.12-1029-tegra` (Jetson Linux 39.2.2), but that build has not been
+exercised on other hardware.
 
 Other Jetson modules, carrier boards, JetPack releases, and kernel versions
 have not been tested.
@@ -80,7 +84,7 @@ enforcement is disabled, so it loads while recording an expected kernel-taint
 warning. Do not use this method when module signature enforcement is enabled.
 
 Every kernel update requires a module built from matching source and headers.
-This repository supports only the exact release listed above. Remove or
+This repository supports only the exact releases listed above. Remove or
 rebuild the module before booting a different kernel.
 
 See the [GitHub Wiki](https://github.com/ThatOneGuyGreggers/jetson-uinput-module/wiki) for the complete installation,
@@ -88,8 +92,8 @@ troubleshooting, and removal guide.
 
 ## Source provenance
 
-The build downloads NVIDIA's Jetson Linux 39.2.1 public source archive and
-extracts:
+The build downloads NVIDIA's Jetson Linux 39.2.1 or 39.2.2 public source
+archive, depending on the running kernel, and extracts:
 
 - `kernel/kernel-noble/drivers/input/misc/uinput.c`
 - `kernel/kernel-noble/drivers/input/input-compat.h`

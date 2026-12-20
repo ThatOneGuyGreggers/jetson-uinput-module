@@ -2,9 +2,9 @@
 
 ## Requirements
 
-- NVIDIA Jetson Linux 39.2.1
-- NVIDIA JetPack `7.2.1-b49`
-- Running kernel `6.8.12-1021-tegra`
+- NVIDIA Jetson Linux 39.2.1 or 39.2.2
+- NVIDIA JetPack `7.2.1-b49` or `7.2.2`
+- Running kernel `6.8.12-1021-tegra` or `6.8.12-1029-tegra`
 - AArch64 Jetson device
 - Matching `nvidia-l4t-kernel-headers`
 - Internet access for the NVIDIA source download
@@ -51,7 +51,7 @@ NVIDIA_SOURCE_ARCHIVE=/path/to/public_sources.tbz2 ./scripts/install.sh
 ## Files installed
 
 ```text
-/lib/modules/6.8.12-1021-tegra/updates/uinput.ko
+/lib/modules/$(uname -r)/updates/uinput.ko
 /etc/modules-load.d/uinput.conf
 /etc/udev/rules.d/70-uinput-access.rules
 ```
