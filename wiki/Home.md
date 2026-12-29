@@ -1,8 +1,9 @@
 # Jetson uinput module
 
-This project restores `/dev/uinput` on NVIDIA Jetson Linux 39.2.1 with the
-stock `6.8.12-1021-tegra` kernel. It builds only the missing loadable module;
-it does not replace the kernel image or flash the Jetson.
+This project restores `/dev/uinput` on NVIDIA Jetson Linux 39.2.1 and 39.2.2
+with the stock `6.8.12-1021-tegra` or `6.8.12-1029-tegra` kernel. It builds
+only the missing loadable module; it does not replace the kernel image or
+flash the Jetson.
 
 > **AI authorship notice:** This repository and wiki were 100% written by AI
 > using OpenAI ChatGPT GPT-5.6 Sol on Medium through OpenCode.
@@ -32,9 +33,9 @@ than replacing `/boot/Image` and requires no reboot for initial use.
 
 ## Scope
 
-This repository supports one exact kernel ABI: `6.8.12-1021-tegra` from
-Jetson Linux 39.2.1. It does not claim compatibility with other JetPack or
-Jetson Linux releases.
+This repository supports two exact kernel ABIs: `6.8.12-1021-tegra` from
+Jetson Linux 39.2.1 and `6.8.12-1029-tegra` from Jetson Linux 39.2.2. It does
+not claim compatibility with other JetPack or Jetson Linux releases.
 
 ## Tested hardware
 
